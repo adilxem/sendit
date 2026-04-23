@@ -5,7 +5,6 @@ target/
 
 # IDE configuration
 .gitattributes
-.idea/
 
 # Local environment configuration
 src/main/resources/application.properties
